@@ -1,8 +1,8 @@
 # Problem 1 – High-Precision Bond Pricing Engine
 **Candidate Name:** Papasani Suhitha
 **Institution & Roll Identifier:** VIT-AP University | 23BCE7826
-**GitHub Repository Link:** [URL]
-**Target Commit Hash:** [SHA]
+**GitHub Repository Link:** https://github.com/suhitha124/yubi-challenge-1-bond-pricing
+**Target Commit Hash:** 9d3854d
 
 ## 1. Problem Definition
 Price fixed-income instruments deterministically at high throughput from term sheets (coupon, frequency, day-count, business-day rules, stubs, EOM) and market data (yield, price, zero curve), and quantify price sensitivity: duration, convexity, DV01 and price elasticity (demand and price-yield).
