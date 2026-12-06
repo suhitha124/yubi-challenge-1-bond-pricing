@@ -1,6 +1,6 @@
 # Problem 1 – High-Precision Bond Pricing Engine
-**Candidate Name:** [FULL NAME]
-**Institution & Roll Identifier:** [COLLEGE | ROLL NO]
+**Candidate Name:** Papasani Suhitha
+**Institution & Roll Identifier:** VIT-AP University | 23BCE7826
 **GitHub Repository Link:** [URL]
 **Target Commit Hash:** [SHA]
 
